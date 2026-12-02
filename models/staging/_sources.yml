@@ -1,8 +1,23 @@
 sources:
- - name: raw
-   description: ข้อมูล Northwind ที่โหลดจาก CSV
-   schema: raw
-   tables:
-   - name: suppliers
-     description: ผู้จำหน่ายสินค้า
-     
+  - name: raw
+    description: ข้อมูล Northwind ที่โหลดจาก CSV
+    schema: raw
+    tables:
+      - name: customer
+        description: ลูกค้า
+      - name: employees
+        description: พนักงาน
+      - name: orders
+        description: ใบสั่งซื้อ
+      - name: order_details
+        description: รายการสินค้าในใบสั่งซื้อ
+      - name: legacy_orders
+        description: ใบสั่งซื้อจากระบบเดิม
+      - name: legacy_order_details
+        description: รายการสินค้าในใบสั่งซื้อจากระบบเดิม
+      - name: products
+        description: สินค้า
+      - name: shippers
+        description: ผู้ขนส่ง
+      - name: suppliers
+        description: ผู้จำหน่ายสินค้า
