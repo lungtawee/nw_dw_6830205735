@@ -12,7 +12,7 @@ import duckdb
 # ให้พิมพ์ภาษาไทยได้บน Windows ทุกรุ่น
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 DB_PATH = ROOT / "northwind_dw.duckdb"
 
 
